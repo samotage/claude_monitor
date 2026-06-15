@@ -3,6 +3,7 @@
 
 require 'yaml'
 require 'fileutils'
+require 'time'
 require_relative 'logger'
 
 # QueueManager - Manages the PRD queue for continuous processing
